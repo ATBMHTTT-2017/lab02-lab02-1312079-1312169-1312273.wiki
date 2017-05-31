@@ -27,6 +27,3 @@ Welcome to the lab02-lab02-1312079-1312169-1312273 wiki!
 
 ### Page 6: 
 #### Yêu cầu 6: Xây dựng giải pháp cho phép trưởng dự án mã hóa thông tin chi tiêu của dự án của mình và chỉ cho phép một số người dùng nhất định giải mã thông tin này.
-
-### Page 7: 
-#### Yêu cầu 7: Chỉ trưởng dự án được phép xem và cập nhật thông tin chi tiêu của dự án của mình.
